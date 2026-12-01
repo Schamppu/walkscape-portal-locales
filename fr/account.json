@@ -63,8 +63,6 @@
     },
     "betaDownloadInfo": {
       "dialogTitle": "Télécharger le client du jeu",
-      "termsOfServiceDisclaimer": "En cliquant sur \"Accepter\", vous acceptez de suivre les <tos>Conditions d'utilisation</tos> et les Règles du Jeu.",
-      "acceptTermsButton": "Accepter",
       "android": {
         "title": "Pour les utilisateurs Android :",
         "instructions": "Vous utilisez Android. Il y a deux étapes pour accéder à la version Bêta de WalkScape :",
@@ -75,29 +73,6 @@
       "ios": {
         "title": "Pour les utilisateurs iOS :",
         "instructions": "Si vous utilisez iOS, <testflightLink>cliquez sur ce lien pour rejoindre le TestFlight de WalkScape et télécharger le jeu</testflightLink>."
-      },
-      "gameRules": {
-        "1": {
-          "title": "Uniquement de vrais pas",
-          "description": "Dans WalkScape, les pas sont générés en marchant avec vos jambes. Nous nous opposons fermement à n'importe quelle autre méthode générant des pas sans marcher et dissuadons de les promouvoir au sein de notre communauté (Reddit, Portal, Discord). Les seules exceptions sont les situations dans lesquelles les jambes bougent naturellement de manière à compter comme des pas (tel que faire du vélo) et seulement dans la mesure où le rythme des pas est suffisamment bas pour ne pas être considéré comme un abus."
-        },
-        "title": "Règles du Jeu",
-        "2": {
-          "title": "1 appareil = 1 compte = 1 personne",
-          "description": "Nous nous attendons à seul joueur par compte et par appareil. Ne partagez ni votre appareil ni votre compte avec quiconque. L'utilisation d'émulateurs ou le fait de jouer sur plusieurs appareils simultanément n'est pas autorisé de même que l'ouverture de multiple instances du jeu sur le même appareil."
-        },
-        "4": {
-          "title": "Versions officielles uniquement",
-          "description": "Ne jouez qu'aux versions distribuées via les canaux officiels. N'essayez pas de créer vos propres bundles, compilations ou versions du jeu, ni télécharger ou partager des versions non-officielles fournies par un tiers."
-        },
-        "5": {
-          "title": "Soyez aimable :)",
-          "description": "WalkScape est un jeu social, qui se déroule dans un monde virtuel, mais avec des vraies personnes. Nous attendons de tous les Walkers qu'ils se traitent mutuellement avec respect, que ce soit dans le jeu, sur nos réseaux sociaux ou dans la vraie vie. Toutes formes de harcèlement ou de discrimination sont totalement proscrites."
-        },
-        "3": {
-          "title": "Signaler l'exploitation de bugs et les comportements négatifs",
-          "description": "Ne partagez et n'encouragez pas la triche ou l'exploitation de bugs avec d'autres joueurs. Si vous repérez des bugs majeurs ou des manières de les exploiter de façons abusives, signalez-les à l'équipe sur les canaux de signalement officiels ou en contactant un membre de l'équipe directement."
-        }
       }
     },
     "profilePhoto": {

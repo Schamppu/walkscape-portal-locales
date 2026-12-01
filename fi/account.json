@@ -19,7 +19,6 @@
       "unlinkAction": "Poista linkitys"
     },
     "betaDownloadInfo": {
-      "acceptTermsButton": "Hyväksy",
       "android": {
         "downloadFromGooglePlay": "Kun olet liittynyt ryhmään, voit <playStoreLink>ladata pelin Google Playsta</playStoreLink>.",
         "instructions": "Käytät Androidia. WalkScapen beta-version lataamiseen on kaksi vaihetta:",
@@ -30,30 +29,6 @@
       "ios": {
         "instructions": "Jos käytät iOS:ää <testflightLink>klikkaa tätä linkkiä liittyäksesi WalkScapen TestFlight-ohjelmaan ja ladataksesi pelin</testflightLink>.",
         "title": "iOS-käyttäjille:"
-      },
-      "termsOfServiceDisclaimer": "Painamalla 'Hyväksyn' sitoudut noudattamaan <tos>Käyttöehtojamme</tos> ja pelisääntöjä.",
-      "gameRules": {
-        "title": "Pelisäännöt",
-        "1": {
-          "title": "Vain oikeasti käveltyjä askeleita",
-          "description": "WalkScapessa askeleita voi kerryttää kävelemällä oikeassa elämässä. Tuomitsemme kaikki kerryttämismetodit, jotka eivät ole kävelyä ja pyydämme välttämään vastaavien menetelmien mainostamista yhteisössämme (Reddit, Portal, Discord). Ainoina poikkeuksina toimivat tilanteet, joissa jalat liikkuvat siten luonnollisesti, että ne on laskettavissa askeleiksi kohtuullisissa lukumäärissä. Esimerkkitilanteena toimii pyöräily."
-        },
-        "2": {
-          "title": "1 laite = 1 käyttäjätunnus = 1 henkilö",
-          "description": "Oletamme yhden pelaajan pelaavan yhdellä laitteella. Älä jaa laitettasi tai käyttäjätunnustasi kenellekkään. Emulaattoreiden käyttäminen, tai useammalla kuin yhdellä laitteella pelaaminen samanaikaisesti ei ole sallittua. Älä käynnistä useampaa kuin yhtä samanaikaista peli-instanssia laitteelle."
-        },
-        "3": {
-          "title": "Ilmianna huijauskeinot ja huono käytös",
-          "description": "Älä jaa tietoa huijauskeinoista äläkä rohkaise huijaamaan. Mikäli löydät merkittäviä bugeja tai huijauskeinoja pelistä, pyydämme ilmoittamaan niistä tiimille virallisia raportointiväyliä pitkin tai pingaamalla tiimiläistä suoraan."
-        },
-        "4": {
-          "title": "Vain viralliset sovellusjakelut",
-          "description": "Pelaa vain virallisten sovellusjakeluiden versioita. Älä yritä luoda tai rakentaa omia sovellusversioita tai -jakeluita pelistä, äläkä lataa tai jaa muiden luomia, epävirallisia versioita."
-        },
-        "5": {
-          "title": "Pelaa kiltisti :)",
-          "description": "WalkScape on virtuaalimaailmassa oikeiden ihmisten kanssa pelattava peli. Odotamme kaikkien Kävelijöiden kohtelevan toisiaan kunnioituksella riippumatta siitä, tapahtuuko kommunikointi pelissä, sosiaalisessa mediassa tai oikeassa elämässä. Kaikki häirinnän ja syrjinnän muodot ovat ehdottomasti kiellettyjä."
-        }
       }
     },
     "bmac": {

@@ -34,29 +34,6 @@
       "understand": "Entiendo"
     },
     "betaDownloadInfo": {
-      "gameRules": {
-        "2": {
-          "description": "Esperamos un solo jugador por cuenta y por dispositivo. No compartas tu dispositivo o cuenta con ninguna otra persona. El uso de emuladores o jugar en multiples dispositivos a la vez no está permitido. No tengas multiples instancias del juego corriendo a la vez en el mismo dispositivo.",
-          "title": "1 dispositivo = 1 cuenta = 1 persona"
-        },
-        "3": {
-          "description": "No compartas o promuevas el uso de trucos o abusos técnicos con otros jugadores. Si encuentras problemas serios o abusos técnicos en el juego, comunícaselo al equipo a través de los canales oficiales, o contactando directamente a algún miembro del equipo.",
-          "title": "Reportar abusos técnicos y mal comportamiento"
-        },
-        "1": {
-          "description": "En WalkScape, los pasos se generan al andar con tus piernas. Nos oponemos firmemente a cualquier otro método para generar pasos, y te desanimamos a que promuevas un comportamiento incorrecto en nuestra comunidad (Reddit, Portal, Discord). Las únicas excepciones son aquellas situaciones en las que las piernas se muevan de forma natural, y por tanto contando como pasos (por ejemplo, ciclismo), pero siempre y cuando la tasa de pasos sea lo suficientemente pequeña como para no ser abusada.",
-          "title": "Solo pasos reales"
-        },
-        "5": {
-          "description": "WalkScape es un juego social, jugado en un mundo virtual, pero con gente real. Esperamos que todos los Caminantes traten a los demás con respeto, tanto dentro del juego como en las redes sociales o en la vida real. Todas las formas de acoso y discriminación están terminantemente prohibidas.",
-          "title": "Juega limpio :)"
-        },
-        "4": {
-          "title": "Solo distribuciones oficiales",
-          "description": "Solo juega a versiones distribuidas a través de los canales oficiales. No intentes crear tus propios paquetes, compilaciones o distribuciones del juego, o descargar o compartir compilaciones no oficiales distribuidas por otras personas."
-        },
-        "title": "Reglas del juego"
-      },
       "android": {
         "downloadFromGooglePlay": "Después de unirte al grupo, tendrás acceso a la <playStoreLink>descarga del juego desde Google Play</playStoreLink>.",
         "title": "Para usuarios de Android:",
@@ -64,8 +41,6 @@
         "joinGoogleGroup": "Únete al <googleGroup>Grupo de la Beta cerrada de WalkScape</googleGroup>."
       },
       "dialogTitle": "Descargar el cliente de juego",
-      "termsOfServiceDisclaimer": "Pulsando 'Aceptar', estás de acuerdo en seguir nuestros <tos>Términos de Servicio</tos> y nuestras Reglas de Juego.",
-      "acceptTermsButton": "Aceptar",
       "ios": {
         "title": "Para usuarios de iOS:",
         "instructions": "Si estás usando iOS, <testflightLink>pulsa en este enlace para unirte al TestFlight de WalkScape y descargar el juego</testflightLink>."

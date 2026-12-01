@@ -20,7 +20,6 @@
       "unlinkAction": "Scollega"
     },
     "betaDownloadInfo": {
-      "acceptTermsButton": "Accetta",
       "android": {
         "downloadFromGooglePlay": "Dopo esserti unito/a al gruppo, potrai <playStoreLink>scaricare il gioco da Google Play</playStoreLink>.",
         "instructions": "Stai usando Android. Per accedere alla versione Beta di WalkScape effettua i seguenti passaggi:",
@@ -33,30 +32,6 @@
       "ios": {
         "instructions": "Se utilizzi iOS <testflightLink>clicca su questo link per unirti al TestFlight di WalkScape e scaricare il gioco</testflightLink>. Se TestFlight richiede un codice, clicca nuovamente sul collegamento.",
         "title": "Per utenti iOS:"
-      },
-      "termsOfServiceDisclaimer": "Cliccando 'Accetta' dichiari di acconsentire ai <tos>Termini di servizio</tos> ed alle nostre Regole di Gioco.",
-      "gameRules": {
-        "2": {
-          "title": "1 dispositivo = 1 account = 1 persona",
-          "description": "Ci aspettiamo che ogni giocatore utilizzi un solo account su un solo dispositivo. Non condividere il tuo dispositivo o account con nessun altro. Non è consentito l'uso di emulatori o di giocare su più dispositivi contemporaneamente. Non è consentito eseguire più istanze del gioco contemporaneamente sullo stesso dispositivo."
-        },
-        "1": {
-          "description": "Su WalkScape, i passi vengono generati camminando con le tue gambe. Ci opponiamo fermamente a qualsiasi metodo per generare passi diverso dalla camminata e ne scoraggiamo la promozione nelle nostre community (Reddit, Portal, Discord). Le uniche eccezioni, sono le situazioni in cui le gambe si muovono naturalmente in modi simili alla camminata (bicicletta, ellittica) e solo a condizione che il numero di passi conteggiato sia basso abbastanza da non poter essere abusato.",
-          "title": "Solo passi reali"
-        },
-        "3": {
-          "title": "Segnala exploit e comportamenti scorretti",
-          "description": "Non condividere o incoraggiare trucchi o l'uso di exploit con altri giocatori. Se trovi gravi bug o exploit nel gioco, segnalali al team tramite i canali di segnalazione ufficiali o scrivendo direttamente ad un membro del team."
-        },
-        "4": {
-          "title": "Solo distribuzioni ufficiali",
-          "description": "Gioca solo alle versioni distribuite attraverso i canali ufficiali. Non cercare di creare tuoi bundle, build o distribuzioni del gioco, né scaricare o condividere build non ufficiali distribuite da terzi."
-        },
-        "5": {
-          "title": "Gioca correttamente :)",
-          "description": "WalkScape è un gioco sociale, ambientato in un mondo virtuale, ma con persone reali. Ci aspettiamo che tutti i Walker si rispettino gli uni con gli altri, che sia in gioco, sui nostri social media o nella vita reale. Qualsiasi forma di molestie o discriminazione è assolutamente proibita."
-        },
-        "title": "Regole di Gioco"
       }
     },
     "bmac": {

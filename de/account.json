@@ -19,7 +19,6 @@
       "unlinkAction": "Verbindung aufheben"
     },
     "betaDownloadInfo": {
-      "acceptTermsButton": "Akzeptieren",
       "android": {
         "downloadFromGooglePlay": "Nachdem du der Gruppe beigetreten bist, hast du die Möglichkeit, <playStoreLink>das Spiel von Google Play herunterzuladen</playStoreLink>.",
         "instructions": "Du benutzt Android. Um Zugang zur Beta-Version von WalkScape zu erhalten, musst du zwei Schritten folgen:",
@@ -31,30 +30,6 @@
       "ios": {
         "instructions": "Fals du iOS verwendest <testflightLink>Klicke auf diesen Link, um WalkScape's TestFlight beizutreten und das Spiel herunterzuladen</testflightLink>. Wenn TestFlight nach einem Code fragt, klicke einfach erneut auf den Link.",
         "title": "Für iOS-Benutzer:"
-      },
-      "termsOfServiceDisclaimer": "Wenn du auf 'Akzeptieren' klickst, stimmst du unseren <tos>Nutzungsbedingungen</tos> und unseren Spielregeln zu.",
-      "gameRules": {
-        "4": {
-          "title": "Nur offizielle Verteilungen",
-          "description": "Spiele nur Versionen, die über offizielle Kanäle verteilt werden. Versucht nicht, eure eigenen Pakete, Builds oder Distributionen des Spiels zu erstellen oder inoffizielle Builds herunterzuladen oder weiterzugeben, die von anderen verteilt wurden."
-        },
-        "2": {
-          "title": "1 Gerät = 1 Konto = 1 Person",
-          "description": "Wir erwarten, dass ein Spieler nur mit einem Konto und einem Gerät spielt. Teile dein Gerät oder dein Konto nicht mit jemand anderem. Die Verwendung von Emulatoren oder das gleichzeitige Spielen auf mehreren Geräten ist nicht gestattet. Es dürfen nicht mehrere Instanzen des Spiels auf demselben Gerät ausgeführt werden."
-        },
-        "3": {
-          "title": "Exploits und Fehlverhalten melden",
-          "description": "Teile oder ermutige andere Spieler nicht zum Cheaten oder zur Nutzung von Exploits. Wenn du schwerwiegende Bugs oder Exploits im Spiel findest, meldest du sie dem Team über die offiziellen Meldekanäle oder indem du ein Teammitglied direkt anschreibst."
-        },
-        "1": {
-          "title": "Nur echte Schritte",
-          "description": "In WalkScape werden Schritte durch das Gehen mit den Beinen erzeugt. Wir lehnen alle Methoden zur Erzeugung von Schritten ab, die nicht mit dem Gehen zu tun haben, und raten davon ab, sie in unserer Community (Reddit, Portal, Discord) zu bewerben. Die einzigen Ausnahmen sind Situationen, in denen sich die Beine auf natürliche Weise so bewegen, dass sie als Schritte zählen (z. B. beim Radfahren), und nur solange die gezählte Schrittzahl niedrig genug ist, um nicht missbraucht werden zu können."
-        },
-        "5": {
-          "description": "WalkScape ist ein soziales Spiel, das in einer virtuellen Welt, aber mit echten Menschen gespielt wird. Wir erwarten von allen Walkern, dass sie sich gegenseitig mit Respekt behandeln, sei es im Spiel, in unseren sozialen Medien oder im echten Leben. Alle Formen von Belästigung und Diskriminierung sind absolut verboten.",
-          "title": "Spielt nett :)"
-        },
-        "title": "Spielregeln"
       }
     },
     "bmac": {

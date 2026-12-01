@@ -50,15 +50,6 @@
       }
     },
     "betaDownloadInfo": {
-      "gameRules": {
-        "title": "Žaidimo Taisyklės",
-        "1": {
-          "title": "Tik tikri žingsniai"
-        },
-        "2": {
-          "title": "1 prietaisas = 1 paskyra = 1 žmogus"
-        }
-      },
       "android": {
         "title": "Android vartotojams:"
       },

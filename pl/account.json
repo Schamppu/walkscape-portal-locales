@@ -20,32 +20,7 @@
       "inProgress": "Łączenie Discord..."
     },
     "betaDownloadInfo": {
-      "gameRules": {
-        "1": {
-          "description": "W WalkScape kroki są generowane poprzez poruszanie twoimi własnymi nogami. Mocno sprzeciwiamy się jakimkolwiek metodom opartym o nie-chodzenie, jakie mogą generować kroki oraz promowaniu takich metod w naszej społeczności (Reddit, Portal, Discord). Wyjątkiem są sytuacje, w jakich twoja noga porusza się naturalnie w sposób, jaki można liczyć za krok (na przykład jazda na rowerze) oraz tylko tak długo, jak zliczona liczba kroków jest na tyle niska, że nie można jej uznawać za nadużycie.",
-          "title": "Tylko faktyczne kroki"
-        },
-        "5": {
-          "description": "WalkScape to gra społecznościowa, grana w wirtualnym świecie, ale z udziałem żywych osób. Oczekujemy, że wszyscy Podróżnicy będą traktować się z respektem, niezależnie czy w grze, czy w mediach społecznościowych lub realnym życiu. Jakiekolwiek formy zastraszania lub dyskryminacji są absolutnie zabronione.",
-          "title": "Graj miło :)"
-        },
-        "2": {
-          "title": "1 urządzenie = 1 konto = 1 osoba",
-          "description": "Oczekujemy, że jeden gracz będzie grał na jednym koncie oraz jednym urządzeniu. Nie dziel się swoim urządzeniem lub kontem z innymi. Używanie emulatorów do gry na wielu urządzeniach w tym samym czasie jest niedozwolone. Również nie uruchamiaj wielu instancji gry na jednym urządzeniu."
-        },
-        "3": {
-          "title": "Zgłaszaj błędy i złe zachowania",
-          "description": "Nie dziel się informacjami o oszustwach i nie zachęcaj do tego, również nie używaj exploitów z innymi. Jeżeli znajdziesz poważny błąd lub exploit w grze, zgłoś go do teamu gry poprzez oficjalne kanały służące do zgłoszeń lub pingując członka teamu."
-        },
-        "4": {
-          "title": "Tylko oficjalna dystrybucja",
-          "description": "Graj tylko używając oficjalnie dystrybuowanych wersji poprzez oficjalne kanały. Nie twórz swoich własnych paczek, buildów lub dystrybucji gry oraz nie pobieraj i nie dziel się nieoficjalnymi wersjami, które mogą być rozpowszechniane przez inne osoby."
-        },
-        "title": "Zasady Gry"
-      },
       "dialogTitle": "Pobierz klient gry",
-      "termsOfServiceDisclaimer": "Klikając 'Akceptuję' zgadzasz się na nasze <tos>Terms of Service</tos> oraz Zasady Gry.",
-      "acceptTermsButton": "Akceptuję",
       "android": {
         "title": "Dla użytkowników Androida:",
         "instructions": "Używasz systemu Android. Są dwa kroki, by otrzymać dostęp do Bety gry WalkScape:",
