@@ -2,7 +2,8 @@
   "singulars": {
     "title": "Beta application",
     "formSubmissionPreview": {
-      "alreadySubmittedApplicationMessage": "You already posted an application. Here is the summary:",
+      "applicationReceivedMessage": "Thank you for applying to the WalkScape Closed Beta! We will send you an email when your application is accepted.",
+      "backButton": "Back",
       "deviceModelLabel": "Device model:",
       "averageStepsPerWeekLabel": "Average steps per week:",
       "androidDeviceCheckedLabel": "Android:",
