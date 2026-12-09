@@ -16,18 +16,20 @@
     "singulars": {
         "infoSection": {
             "betaLinking": "I sostenitori <patreonLink>Patreon</patreonLink> o <bmacLink>Buy Me a Coffee</bmacLink>, hanno un accesso garantito al gioco. Se sei un sostenitore, devi collegare il tuo profilo Portal ai servizi nella <accountLink>pagina Account</accountLink>. Altrimenti puoi inviare una richiesta per entrare nella lista d'attesa.",
-            "closedBetaAccess": "Attualmente è in corso un beta test ad accesso limitato e accettiamo regolarmente nuovi giocatori.",
-            "title": "Informazioni importanti sulla closed beta"
+            "closedBetaAccess": "Al momento è in corso la Closed Beta e accettiamo regolarmente nuovi giocatori.",
+            "title": "Informazioni importanti sulla Closed Beta"
         },
-        "linkToSite": "Il Portale WalkScape è una piattaforma social associata al gioco <wsSite>WalkScape</wsSite>.",
+        "linkToSite": "WalkScape Portal è una piattaforma social associata al gioco <wsSite>WalkScape</wsSite>.",
         "statsSection": {
             "title": "Alcune statistiche divertenti:"
         },
-        "welcomeMessage": "Benvenuti sul Portale di WalkScape",
+        "welcomeMessage": "Benvenuto su WalkScape Portal",
         "systemMessages": "Messaggi di sistema",
         "newUser": {
             "title": "Benvenuto, {{username}}!",
-            "description": "Grazie per esserti registrati su WalkScape! Per concludere l'impostazione del tuo profilo, vai alla <accountLink>pagina Account</accountLink> e connetti i tuoi profili Patreon o Buy Me a Coffee, o manda una richiesta per partecipare alla Beta ad Accesso Limitato. Buona Camminata, e ricordati di rimanere ben idratato!"
+            "description": "Grazie per esserti registrato su WalkScape! Per concludere l'impostazione del tuo profilo, vai alla <accountLink>pagina Account</accountLink> e connetti i tuoi profili Patreon o Buy Me a Coffee, o manda una richiesta per partecipare alla Closed Beta. Buona camminata, e ricordati di rimanere ben idratato!",
+            "openWalkScapeButton": "Apri WalkScape",
+            "goToAccountButton": "Vai alla pagina Account"
         }
     }
 }
