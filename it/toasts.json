@@ -23,11 +23,11 @@
                 "3013": "La registrazione non è avvenuta",
                 "3014": "Caratteristiche mancanti nel corpo della richiesta",
                 "3015-post": "Il post non esiste",
-                "3016": "Parametry di ricerca mancanti",
+                "3016": "Parametri di ricerca mancanti",
                 "3017": "Caratteristiche del testo formattate erratamente",
                 "3018": "La richiesta è scaduta",
                 "3019": "Nome utente errato",
-                "3019-a": "Nome utente invalido: Spazi vuoti all'inizio o allafine non sono permessi",
+                "3019-a": "Nome utente non valido: non sono permessi spazi all'inizio o alla fine",
                 "3019-b": "Nome utente invalido: Spazi vuoti consecutivi non sono permessi",
                 "3019-c": "Nome utente invalido: Il nome utente deve essere lungo almeno 3 caratteri.",
                 "3019-d": "Nome utente invalido: Il nome utente deve contenere almeno 3 caratteri oltre agli spazi vuoti",
@@ -36,7 +36,7 @@
                 "3021": "Questa email è già stata confermata",
                 "3022": "Il codice temporaneo non è valido",
                 "3024": "Stringa di ricerca errata",
-                "3024-a": "La stringa di ricerca deve contenere almeno 3 caratteri altre agli spazi",
+                "3024-a": "La stringa di ricerca deve contenere almeno 3 caratteri oltre agli spazi",
                 "3025": "Non è stato possibile riscattare il codice",
                 "3025-a": "L'utente ha già l'accesso alla beta",
                 "2002": "Nessun permesso",
@@ -47,7 +47,11 @@
                 "3023": "L'invito non esiste",
                 "2002-ban": "Questo account è stato bannato da WalkScape. Per presentare ricorso contro questa decisione, contattare l'assistenza all'indirizzo mail support@walkscape.app.",
                 "6665": "L'utente è stato temporaneamente bannato",
-                "6666": "L'utente è stato bannato"
+                "6666": "L'utente è stato bannato",
+                "3035": "L'email non è stata verificata. Controlla la tua casella di posta.",
+                "3036": "Questo account non ha ancora accesso alla Closed Beta",
+                "3037": "Troppi tentativi. Attendi un po' e riprova.",
+                "3038": "La password deve contenere almeno 8 caratteri"
             }
         },
         "success": {
