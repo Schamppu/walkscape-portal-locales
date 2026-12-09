@@ -70,14 +70,14 @@
       "invitedStatus": "Invitato",
       "notInvited": "Non invitato",
       "seeExistingApplication": "Rivedi la tua richiesta d'accesso",
-      "title": "Beta ad Accesso Limitato:",
+      "title": "Closed Beta:",
       "eligibleForNextWave": "Idoneo alla prossima ondata",
-      "accessUntil": "Accedi fino al {{dateString}}",
+      "accessUntil": "Accesso fino al {{dateString}}",
       "expiredModal": {
         "title": "Il tuo periodo di accesso temporaneo si è concluso",
-        "apply": "<betaApplicationLink>Richiesto l'accesso alla beta</betaApplicationLink> ed in attesa di un invito",
-        "support": "Supportaci con <patreonLink>Patreon</patreonLink> o con <bmacLink>Buy Me a Coffee</bmacLink>. I sostenitori riottengono l'accesso immediatamente.",
-        "description": "Grazie per aver partecipato alla beta chiusa di WalkScape! Il tuo periodo di accesso limitato si è concluso, ma non temere, potrai ancora continuare a giocare:"
+        "apply": "<betaApplicationLink>Richiedendo l'accesso alla beta</betaApplicationLink> e aspettando un invito",
+        "support": "Sostenendoci su <patreonLink>Patreon</patreonLink> o <bmacLink>Buy Me a Coffee</bmacLink>. I sostenitori riottengono subito l'accesso.",
+        "description": "Grazie per aver partecipato alla Closed Beta di WalkScape! Il tuo accesso a tempo limitato è scaduto, ma non preoccuparti, puoi continuare a giocare:"
       },
       "accessExpired": "Accesso scaduto il {{dateString}}"
     },
@@ -180,13 +180,14 @@
         "long": "Il tuo account è stato bannato definitivamente",
         "short": "Sei stato bannato"
       },
-      "instructions": "Non sarai in grado di eseguire l'accesso al gioco e alcune funzionalità saranno inaccessibili nel portale. Se pensi che ci sia stato un errore o vuoi fare ricorso sulla decisione presa, contatta il supporto a <supportEmailLink>support@walkscape.app</supportEmailLink>."
+      "instructions": "Non sarai in grado di eseguire l'accesso al gioco e alcune funzionalità saranno inaccessibili nel Portal. Se pensi che ci sia stato un errore o vuoi fare ricorso sulla decisione presa, contatta il supporto a <supportEmailLink>support@walkscape.app</supportEmailLink>."
     },
     "deleteAccount": {
       "title": "Cancella Account",
       "modalText": "Questo causerà la <b>cancellazione definitiva</b> di tutti i personaggi, le impostazioni e i dati associati all'account. Se sei sicuro, digita <danger>DELETE</danger> nel campo di testo sottostante.",
       "modalTitle": "Eliminare definitivamente l'account?",
-      "confirmButton": "Cancella"
+      "confirmButton": "Cancella",
+      "passwordLabel": "Inserisci la password per confermare"
     }
   }
 }
