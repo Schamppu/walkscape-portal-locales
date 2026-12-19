@@ -1,1 +1,45 @@
-{}
+{
+  "singulars": {
+    "meta": {
+      "description": "Podívej se na profil uživatele {{username}}!"
+    },
+    "general": {
+      "joinedOn": "Přidán:",
+      "seeFull": "Zobrazit celý profil"
+    },
+    "privacy": {
+      "title": "Nastavení soukromí",
+      "profileVisibility": "Viditelnost profilu",
+      "private": "Soukromý",
+      "friends": "Pouze přátelé",
+      "public": "Veřejné"
+    },
+    "accountLinking": {
+      "getCodeButton": "Získat kód",
+      "codeFormFieldLabel": "Kód obdržený e-mailem",
+      "linkAccountButton": "Připojit účet",
+      "notLinkedStatus": "Nepřipojeno",
+      "linkedStatus": "Připojeno",
+      "unlinkAction": "Odpojit",
+      "noSubscription": "Bez předplatného"
+    },
+    "banned": {
+      "permanent": {
+        "long": "Váš účet byl trvale zablokován",
+        "short": "Zablokován"
+      },
+      "temp": {
+        "long": "Váš účet byl zablokován do <em>{{ date }}</em>",
+        "short": "Zablokován do<em>{{ date }}</em>."
+      },
+      "instructions": "Do hry se nebudete moci přihlásit a některé funkce na portálu budou nedostupné. Pokud se domníváte, že došlo k omylu, nebo chcete-li se proti tomuto rozhodnutí odvolat, kontaktujte podporu WalkScape na adrese <supportEmailLink>support@walkscape.app</supportEmailLink>.",
+      "friendsList": "Správa přátel byla zakázána, dokud nebude zákaz zrušen."
+    },
+    "header": {
+      "introduction": "Ahoj {{ username }}"
+    },
+    "bmac": {
+      "statusTitle": "Bmac:"
+    }
+  }
+}
