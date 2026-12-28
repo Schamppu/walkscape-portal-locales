@@ -12,11 +12,7 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "downloadFromGooglePlay": "Gruba katıldıktan sonra, <playStoreLink>oyunu Google Play'den indirme linkine</playStoreLink> erişebilirsin.",
-        "instructions": "Android kullanıyorsun. WalkScape'in Beta sürümüne erişmen için iki adım var:",
-        "joinGoogleGroup": "<googleGroup>WalkScape Kapalı Beta Google Grubu</googleGroup>'na katıl.",
-        "title": "Android kullanıcıları için:",
-        "useSameGoogleAccount": "<b>Not!</b> Google Play’de hangi hesapla giriş yaptıysanız, Google Grubuna da aynı hesapla katılmalısınız. Yoksa ikinci linke tıkladığınızda oyun görünmez"
+        "title": "Android kullanıcıları için:"
       },
       "dialogTitle": "Oyunun uygulamasını indir",
       "ios": {

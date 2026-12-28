@@ -20,11 +20,7 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "downloadFromGooglePlay": "Nadat je lid bent geworden van de groep, heb je toegang om <playStoreLink>het spel te downloaden via Google Play</playStoreLink>.",
-        "instructions": "Je gebruikt Android. Er zijn twee stappen om toegang te krijgen tot de bètaversie van WalkScape:",
-        "joinGoogleGroup": "Word lid van <googleGroup>WalkScape Gesloten Bèta Google Groep</googleGroup>.",
-        "title": "Voor Android-gebruikers:",
-        "useSameGoogleAccount": "<b>Let op!</b> Je moet lid worden van de Google Group met hetzelfde Google-account als waarmee je ingelogd ben op Google Play, anders is het spel niet zichtbaar nadat je de tweede link aanklikt"
+        "title": "Voor Android-gebruikers:"
       },
       "dialogTitle": "Spel downloaden",
       "ios": {

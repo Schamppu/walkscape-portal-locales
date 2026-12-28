@@ -35,10 +35,7 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "downloadFromGooglePlay": "Después de unirte al grupo, tendrás acceso a la <playStoreLink>descarga del juego desde Google Play</playStoreLink>.",
-        "title": "Para usuarios de Android:",
-        "instructions": "Estás usando Android. Hay dos pasos para obtener el acceso a la version Beta de WalkScape:",
-        "joinGoogleGroup": "Únete al <googleGroup>Grupo de la Beta cerrada de WalkScape</googleGroup>."
+        "title": "Para usuarios de Android:"
       },
       "dialogTitle": "Descargar el cliente de juego",
       "ios": {

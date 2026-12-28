@@ -64,11 +64,7 @@
     "betaDownloadInfo": {
       "dialogTitle": "Télécharger le client du jeu",
       "android": {
-        "title": "Pour les utilisateurs Android :",
-        "instructions": "Vous utilisez Android. Il y a deux étapes pour accéder à la version Bêta de WalkScape :",
-        "joinGoogleGroup": "Rejoignez <googleGroup>le groupe Google WalkScape Bêta fermée</googleGroup>.",
-        "downloadFromGooglePlay": "Après avoir rejoint le groupe, vous avez accès à <playStoreLink>télécharger le jeu depuis Google Play</playStoreLink>.",
-        "useSameGoogleAccount": "<b>Attention !</b> Vous devez joindre le Groupe Google avec le même compte que vous utilisez pour Google Play. Sinon, vous ne verrez pas le jeu en cliquant sur le second lien."
+        "title": "Pour les utilisateurs Android :"
       },
       "ios": {
         "title": "Pour les utilisateurs iOS :",

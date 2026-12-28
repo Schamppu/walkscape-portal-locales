@@ -20,9 +20,6 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "downloadFromGooglePlay": "Kun olet liittynyt ryhmään, voit <playStoreLink>ladata pelin Google Playsta</playStoreLink>.",
-        "instructions": "Käytät Androidia. WalkScapen beta-version lataamiseen on kaksi vaihetta:",
-        "joinGoogleGroup": "Liity <googleGroup>WalkScape Closed Beta Google-ryhmään</googleGroup>.",
         "title": "Android-käyttäjille:"
       },
       "dialogTitle": "Imuroi peli",

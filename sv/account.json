@@ -12,9 +12,6 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "downloadFromGooglePlay": "När du har gått med i gruppen har du tillgång till <playStoreLink> du kan ladda ner spelet från Google Play</playStoreLink>.",
-        "instructions": "Du använder Android. Det finns två steg för att få tillgång till betaversionen av WalkScape:",
-        "joinGoogleGroup": "Gå med i <googleGroup>WalkScape Closed Beta Google Group</googleGroup>.",
         "title": "För Android-användare:"
       },
       "dialogTitle": "Ladda ner spelklient",
