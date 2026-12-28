@@ -109,7 +109,7 @@
       "joinedOn": "Beigetreten am:"
     },
     "meta": {
-      "description": "Sieh dir {{username}}'s Profil an!"
+      "description": "Sieh dir {{username}}s Profil an!"
     },
     "privacy": {
       "title": "Privatsphäre-Einstellungen",
