@@ -28,7 +28,6 @@
         "newUser": {
             "title": "Benvenuto, {{username}}!",
             "description": "Grazie per esserti registrato su WalkScape! Per concludere l'impostazione del tuo profilo, vai alla <accountLink>pagina Account</accountLink> e connetti i tuoi profili Patreon o Buy Me a Coffee, o manda una richiesta per partecipare alla Closed Beta. Buona camminata, e ricordati di rimanere ben idratato!",
-            "openWalkScapeButton": "Apri WalkScape",
             "goToAccountButton": "Vai alla pagina Account"
         }
     }
