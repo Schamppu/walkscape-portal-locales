@@ -2,7 +2,6 @@
     "singulars": {
         "title": "Beta versija",
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Tu jau iesniedzi pieteikumu. Šeit ir kopsavilkums:",
             "deviceModelLabel": "Ierīces modelis:",
             "averageStepsPerWeekLabel": "Vidējais soļu skaits nedēļā:",
             "androidDeviceCheckedLabel": "Android:",

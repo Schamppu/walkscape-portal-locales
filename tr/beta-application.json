@@ -13,7 +13,6 @@
             "whyInviteToBetaPlaceholder": "Kapalı betaya neden davet edilmen gerektiğini açıkla: Motivasyonun, oyun testleriyle ilgili geçmiş deneyimlerin, erişilebilirlik özelliklerine olan ihtiyaç vb."
         },
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Zaten bir başvurun var. İşte özeti:",
             "androidDeviceCheckedLabel": "Android:",
             "applicationTextLabel": "Başvuru metni:",
             "averageStepsPerWeekLabel": "Haftalık ortalama adım sayısı:",

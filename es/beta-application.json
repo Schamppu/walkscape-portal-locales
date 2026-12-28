@@ -2,7 +2,6 @@
     "singulars": {
         "title": "Solicitud de participación en la Beta",
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Ya has enviado una solicitud. Este es el resumen:",
             "deviceModelLabel": "Modelo de dispositivo:",
             "averageStepsPerWeekLabel": "Media de pasos por semana:",
             "androidDeviceCheckedLabel": "Android:",

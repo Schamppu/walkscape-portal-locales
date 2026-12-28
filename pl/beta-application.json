@@ -2,7 +2,6 @@
     "singulars": {
         "title": "Aplikacja do bety",
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Już zarejestrowano twoją aplikację. Tu jest podsumowanie:",
             "deviceModelLabel": "Model urządzenia:",
             "averageStepsPerWeekLabel": "Średnio kroków na tydzień:",
             "androidDeviceCheckedLabel": "Android:",

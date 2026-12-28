@@ -13,7 +13,6 @@
             "whyInviteToBetaPlaceholder": "Beschreibe, warum du zur geschlossenen Beta eingeladen werden solltest: Deine Motivation, Erfahrungen mit Spieletests, Bedarf an Barrierefreiheit (z.B. Bildschirmleser)"
         },
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Du hast bereits eine Bewerbung geschickt. Hier ist die Zusammenfassung:",
             "androidDeviceCheckedLabel": "Android:",
             "applicationTextLabel": "Bewerbungstext:",
             "averageStepsPerWeekLabel": "Durchschnittliche Schrittzahl pro Woche:",

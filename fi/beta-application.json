@@ -13,7 +13,6 @@
             "whyInviteToBetaPlaceholder": "Kerro miksi sinut pitäisi kutsua suljettuun beta-testiin: motivaatiosi, aiempi kokemuksesi pelien testaamisesta, tarve saavutettavuusominaisuuksille jne."
         },
         "formSubmissionPreview": {
-            "alreadySubmittedApplicationMessage": "Olet jo lähettänyt hakemuksen. Tässä on yhteenveto:",
             "androidDeviceCheckedLabel": "Android:",
             "applicationTextLabel": "Hakemuksen teksti:",
             "averageStepsPerWeekLabel": "Keskimääräiset askeleet viikossa:",
