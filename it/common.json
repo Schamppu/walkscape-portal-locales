@@ -82,14 +82,16 @@
             "block": "Blocca"
         },
         "buttons": {
-            "ok": "Ok"
+            "ok": "Ok",
+            "openWalkScape": "Apri WalkScape"
         },
         "cookieConsent": {
             "prompt": "Questo sito web utilizza i cookie. Cliccando su \"Accetta\" acconsenti al loro utilizzo. Puoi leggere la nostra <0>informativa sulla privacy qui</0>."
         },
         "footer": {
             "privacy-policy": "Politica sulla Privacy",
-            "copyright": "Tutti i diritti sono di Not a Cult Oy"
+            "copyright": "Tutti i diritti sono di Not a Cult Oy",
+            "googlePlayTrademark": "Google Play e il logo Google Play sono marchi di Google LLC."
         }
     }
 }
