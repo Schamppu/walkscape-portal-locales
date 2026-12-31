@@ -21,7 +21,8 @@
     },
     "betaDownloadInfo": {
       "android": {
-        "title": "Per gli utenti Android:"
+        "title": "Per gli utenti Android:",
+        "openAppInstructions": "Tocca il pulsante qui sotto per aprire WalkScape. Se non l'hai ancora installato, si aprirà Google Play."
       },
       "dialogTitle": "Scarica il client di gioco",
       "ios": {
