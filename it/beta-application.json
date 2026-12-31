@@ -17,7 +17,9 @@
             "applicationTextLabel": "Testo della richiesta:",
             "averageStepsPerWeekLabel": "Passi medi a settimana:",
             "deviceModelLabel": "Modello del dispositivo:",
-            "iOSDeviceCheckedLabel": "iOS:"
+            "iOSDeviceCheckedLabel": "iOS:",
+            "applicationReceivedMessage": "Grazie per aver fatto richiesta per la Closed Beta di WalkScape! Ti invieremo un'e-mail quando la tua richiesta sarà accettata.",
+            "backButton": "Indietro"
         },
         "title": "Richiesta di accesso alla beta",
         "landing": {
